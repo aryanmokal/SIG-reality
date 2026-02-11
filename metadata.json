@@ -1,0 +1,8 @@
+
+{
+  "name": "Reality Spectra Ecosystem",
+  "description": "A modern, professional web portal for SIG Reality and Reality Spectra, focusing on AR/VR learning, technical training inspired by VIT Pune, and commercial digital services.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
